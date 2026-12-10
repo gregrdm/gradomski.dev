@@ -2,8 +2,8 @@
 
 > The personal site of Grzegorz Radomski — Android engineer, Senior Software
 > Engineer at Allegro, and the solo developer of sqTile Launcher: a local-first
-> Android home screen built around square tiles, with no accounts, no ads and no
-> analytics SDK.
+> Android home screen built around square tiles, with no accounts, no ads and
+> no analytics unless you opt in.
 
 Three things live here: the product page and backlog for sqTile Launcher, a
 changelog where each release is written up in full — what users asked for, what
