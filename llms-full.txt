@@ -23,7 +23,7 @@ calendar, reminders, habits and unread badges live on one calm grid — and none
 of it goes to a server of mine.
 
 - Local-first — no backend, no account
-- No ads, no tracking SDKs
+- No ads, analytics only if you opt in
 - Free, with a one-time Pro unlock
 - Android 8.0 and newer
 - Available in English, Polish, German, Italian and Ukrainian
@@ -143,7 +143,7 @@ becoming somebody else's problem.
 
 What I care about is the part people actually feel: how fast it opens, how little
 it asks for, how long it keeps working without maintenance. That shows up as a
-short permission list, no accounts, and no analytics SDK following you around. I
+short permission list, no accounts, and no analytics unless you ask for it. I
 ship in small updates and write down what changed.
 
 sqTile is built under **Grzegorz Radomski TECH**. If you want to talk about a
