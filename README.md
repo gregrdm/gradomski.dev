@@ -31,6 +31,8 @@ assets/
 sqTile/privacy-policy.html          sqTile app privacy policy
 kaucja-rush/privacy-policy.html     Kaucja Rush privacy policy (EN)
 kaucja-rush/privacy-policy-pl.html  the same in Polish — keep the two in step
+skydial/privacy-policy.html         Skydial privacy policy (EN); linked from the app
+skydial/privacy-policy-pl.html      the same in Polish — keep the two in step
 ```
 
 ## Local preview
