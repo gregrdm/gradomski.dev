@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Dokąd idziemy? · Medium</title>
+<meta name="description" content="Dokąd idziemy jako ludzie, jak wychowywać dzieci i gdzie będzie AI w 2030 roku. Wersja z effortem Medium, po polsku i angielsku.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/figtree-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/figtree-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/figtree-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/figtree-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/figtree-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/figtree-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Gabarito'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/gabarito-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Gabarito'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/gabarito-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Gabarito'; font-style: normal; font-weight: 800; font-display: swap; src: url(fonts/gabarito-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Gabarito'; font-style: normal; font-weight: 800; font-display: swap; src: url(fonts/gabarito-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#ffab9c,#2a0d3a);--low:light-dark(#ffe2b0,#94345f);--bg:light-dark(#fff,#1c0826);--ink:light-dark(#350f3c,#ffeadf);--plum:light-dark(#3d1145,#12041a);--h1:light-dark(#f58a93,#7a2a5c);--h2:light-dark(#d9527f,#5d1f52);--h3:light-dark(#94306f,#3d1444);--sun:light-dark(#fff6d6,#ffe9c9);--pink:light-dark(#ffcfc6,#43163f);--rose:light-dark(#c22f63,#ff8fa8);--track:light-dark(#ffffffa8,#ffffff1f);--yel:#ffdc3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+html[lang=pl] body [lang=en],html[lang=en] body [lang=pl]{display:none}
+h1,h2,h3,b.n{font-family:Gabarito,Figtree,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,52px);font-weight:800}h2{font-size:clamp(32px,4vw,44px);font-weight:800;max-width:20em}h3{font-size:23px;line-height:1.15}
+p{margin:0;max-width:66ch;text-wrap:pretty}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}
+.lead{font-size:19px;margin-top:16px}
+header{position:sticky;top:0;z-index:5;background:var(--sky);padding:8px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:22px}
+header a{text-decoration:none;font-weight:600;display:flex;align-items:center;min-height:44px}
+header a:hover{text-decoration:underline}
+.logo{font:800 21px Gabarito,sans-serif;margin-right:auto}
+.sw{display:flex;border:2px solid var(--ink);border-radius:24px;overflow:hidden}
+.sw button{font:700 16px Figtree,sans-serif;width:50px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--ink);color:var(--sky)}
+.sw button:focus-visible{outline-offset:-5px}
+.hero{background:linear-gradient(var(--sky),var(--low) 88%)}
+.hero .in{padding:clamp(28px,4vw,52px) 0 0;display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end}
+.hero .w{padding:0 max(5vw,16px)}
+.hero p{font-size:19px}
+.hero svg{display:block;width:100%;height:clamp(300px,40vw,540px);margin-top:-10px}
+.plum{background:var(--plum);color:#ffeadf}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:44px}
+b.n{display:block;font-size:clamp(46px,6vw,76px);color:var(--yel);margin-bottom:12px}
+.three h3{margin-bottom:8px}
+.pink{background:var(--pink)}
+.odds{margin-top:36px;display:grid;gap:22px}
+.odds>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px 40px;align-items:center}
+.odds h3{margin-bottom:4px}
+.bar{height:46px;border-radius:23px;background:var(--track);position:relative}
+.bar i{display:block;height:100%;border-radius:23px;background:var(--h2);min-width:76px;text-align:right;padding:0 16px;font:800 22px/46px Gabarito,sans-serif;color:#fff}
+:root .bar i{background:#b82e63}
+.note{font-size:15px;margin-top:28px}
+.risk{margin-top:52px}
+.risk .three{margin-top:22px}
+.age{background:var(--yel);color:#350f3c;border-radius:28px;padding:clamp(20px,3vw,34px);margin-top:36px;display:grid;grid-template-columns:auto 1fr;gap:16px 40px;align-items:center}
+.age label{font-weight:700;display:block;margin-bottom:8px}
+select{font:700 20px Figtree,sans-serif;height:52px;padding:0 16px;border-radius:14px;border:2px solid #350f3c;background:#fff;color:#350f3c;color-scheme:light;min-width:150px}
+.age p{font:700 clamp(21px,2.4vw,27px)/1.2 Gabarito,sans-serif}
+.ages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.ages article{background:var(--pink);border-radius:28px;padding:24px}
+.ages article.on{background:#b82e63;color:#fff}
+.ages h3{font-size:28px;margin-bottom:10px}
+.ages p+p{margin-top:12px}
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:32px 64px;margin-top:64px;align-items:start}
+ol{margin:0;padding:0;list-style:none;display:grid;gap:20px}
+li b{font-family:Gabarito,sans-serif;font-size:21px;display:block;line-height:1.2;margin-bottom:3px}
+.coral{background:var(--sky)}
+.coral ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:36px}
+footer{font-size:15px}footer h2{font-size:26px}
+footer ul{columns:2;column-gap:56px;padding:0;margin:18px 0 28px;list-style:none}footer li{break-inside:avoid;padding:5px 0}
+@media(max-width:900px){.ages{grid-template-columns:repeat(2,minmax(0,1fr))}.three{gap:32px 28px}.three.fig{grid-template-columns:1fr}.fig div{display:grid;grid-template-columns:200px 1fr;column-gap:24px}.fig b.n{grid-row:span 2}.hero .in,.split{grid-template-columns:1fr}}
+@media(max-width:700px){header a:not(.logo){display:none}.three,.ages,.odds>div,.age,.coral ol{grid-template-columns:1fr}.fig div{display:block}footer ul{columns:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<!-- gradomski.dev: the head tags below, the effort bar and the local fonts are the
+     only things added to the page as exported. See "/where/" in the README. -->
+<link rel="canonical" href="https://www.gradomski.dev/where/medium.html">
+<link rel="icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="effort.css">
+<style>.effort{--bar:#3d1145;--on:#ffdc3d;--on-ink:#350f3c}@media(min-width:761px){html{scroll-padding-top:116px}}</style>
+</head>
+<body>
+<div class="where-top">
+<div class="effort" role="navigation" aria-label="Effort"><span>Effort</span><a href="medium.html" aria-current="page">Medium</a><a href="high.html">High</a><a href="xhigh.html">xHigh</a><a href="max.html">Max</a></div>
+<header><div class="in">
+<a class="logo" href="#top"><span lang="pl">Dokąd idziemy?</span><span lang="en">Where to?</span></a>
+<a href="#world"><span lang="pl">Ludzkość</span><span lang="en">Humanity</span></a>
+<a href="#ai"><span lang="pl">AI 2030</span><span lang="en">AI 2030</span></a>
+<a href="#kids"><span lang="pl">Dzieci</span><span lang="en">Kids</span></a>
+<a href="#now"><span lang="pl">Od dziś</span><span lang="en">Start now</span></a>
+<div class="sw" role="group" aria-label="Język / Language"><button id="b-pl" lang-to="pl" aria-label="Polski">PL</button><button id="b-en" lang-to="en" aria-label="English">EN</button></div>
+</div></header>
+</div>
+<main id="top">
+<section class="hero"><div class="w"><div class="in">
+<h1><span lang="pl">Dokąd idziemy jako ludzie i jak przygotować na to dzieci?</span><span lang="en">Where are we going as humans, and how do we get our kids ready?</span></h1>
+<p><span lang="pl">Krótka odpowiedź: w świat, w którym mądre odpowiedzi są tanie, a cenne stają się osąd, charakter i bliscy ludzie. Nikt nie zna roku 2030. Kierunek można jednak wybrać już dziś.</span><span lang="en">The short answer: into a world where clever answers are cheap, and judgement, character and close relationships become precious. Nobody knows 2030. But you can choose a direction today.</span></p>
+</div></div>
+<svg viewBox="0 0 1440 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Dorosły i dziecko patrzą na drogę ku wschodowi słońca / An adult and a child look down a road towards the sunrise">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--h2)"/><stop offset="1" stop-color="var(--h3)"/></linearGradient><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffc27a"/></linearGradient></defs>
+<circle cx="760" cy="215" r="205" fill="var(--sun)" opacity=".28"/><circle cx="760" cy="215" r="140" fill="var(--sun)"/>
+<g fill="var(--sun)" opacity=".6"><path d="M150 120q10-32 48-26 22-38 64-18 38-10 46 24 40 0 42 20z"/><path d="M1090 84q12-28 44-20 26-34 62-10 38-4 44 30z"/></g>
+<path d="M0 260Q170 170 340 235T700 262Q900 200 1080 232T1440 190V540H0z" fill="var(--h1)"/>
+<g id="town" fill="var(--h2)"><path d="M392 262v-74q0-16 16-16h18q16 0 16 16v74zM450 268V150q28-34 56 0v118zM514 268v-62h52v62zM574 268v-92l22-20 22 20v92z"/><g fill="var(--yel)"><path d="M408 192h8v10h-8zM424 212h8v10h-8zM466 166h9v12h-9zM484 190h9v12h-9zM466 214h9v12h-9zM528 220h8v10h-8zM546 236h8v10h-8zM592 184h8v12h-8zM592 212h8v12h-8z"/></g></g>
+<path d="M0 340Q220 240 470 262T850 290Q1080 220 1440 285V540H0z" fill="url(#g)"/>
+<g><g fill="var(--h3)"><circle cx="1010" cy="226" r="27"/><circle cx="1062" cy="208" r="35"/><circle cx="1262" cy="226" r="32"/><path d="M1006 240h8v34h-8zM1057 232h9v36h-9zM1257 246h9v36h-9z"/></g><path d="M1112 266v-42l38-30 38 30v42z" fill="#ffe2b0"/><path d="M1102 228l48-40 48 40z" fill="#b82e63"/><path d="M1142 238h17v28h-17z" fill="#350f3c"/></g>
+<path d="M724 540C590 450 960 410 800 350 730 322 770 300 762 278L772 277C786 300 768 318 838 344 1040 412 800 446 960 540z" fill="url(#r)"/>
+<path d="M822 338C900 322 1010 322 1092 270L1108 270C1040 332 930 338 850 350zM770 330C690 322 610 318 560 268L546 268C590 330 690 340 782 344z" fill="url(#r)"/>
+<path d="M0 420Q170 350 380 412T700 494Q900 512 1080 462T1440 410V540H0z" fill="var(--plum)"/>
+<g><path d="M878 380h9v122h-9z" fill="#350f3c"/><path d="M834 384h94l20 19-20 19h-94z" fill="var(--yel)"/><text x="889" y="412" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="26" fill="#350f3c">2030</text></g>
+<g>
+<path d="M566 420q-3 48-8 78h20l9-62 9 64h20q-2-46-3-82z" fill="#2a0a32"/>
+<path d="M556 338q30-22 60 0 10 44 7 92-36 10-73 0-2-52 6-92z" fill="#0f8b8d"/><path d="M596 330q16 2 20 8 10 44 7 92l-20 4q6-60-7-104z" fill="#0a6a70"/>
+<path d="M614 344q24 34 36 78l-11 6q-20-28-32-52z" fill="#0a6a70"/><path d="M560 344q-20 36-20 82l12 2q6-28 14-50z" fill="#0f8b8d"/>
+<path d="M578 316h17v18h-17z" fill="#e9a07f"/><circle cx="586" cy="300" r="23" fill="#e9a07f"/><path d="M561 304q-4-34 26-34 30 2 25 36-8 14-25 14t-26-16z" fill="#4a1b2c"/>
+<path d="M664 468l-3 36h15l5-28 5 28h15l-4-38z" fill="#2a0a32"/><path d="M658 420q22-14 44 0 6 26 4 52-26 6-51 0-2-28 3-52z" fill="#fff"/>
+<path d="M662 424q-10 0-19-6l-4 10q10 12 22 12zM700 424q14-14 22-36l9 5q-6 28-26 46z" fill="#fff"/><circle cx="645" cy="425" r="7" fill="#e9a07f"/><circle cx="727" cy="386" r="7" fill="#e9a07f"/>
+<rect x="664" y="424" width="32" height="38" rx="10" fill="var(--yel)"/><rect x="670" y="442" width="20" height="14" rx="4" fill="#e5a900"/>
+<circle cx="680" cy="399" r="19" fill="#e9a07f"/><path d="M659 402q-2-28 21-28t21 28q-7 12-21 12t-21-12z" fill="#7a2f1c"/>
+</g>
+<path d="M727 384C770 300 860 190 930 122" fill="none" stroke="#350f3c" stroke-width="2"/><path d="M930 122l-22-52 58-26 14 60z" fill="#b82e63"/><path d="M930 122l36-78 14 60z" fill="#0f8b8d"/><path d="M930 122q-6 26 14 34t2 32" fill="none" stroke="#b82e63" stroke-width="5"/>
+</svg></section>
+
+<section class="band plum" id="world"><div class="in">
+<h2><span lang="pl">Będzie nas więcej, będziemy starsi i nie będziemy już jedyni w myśleniu</span><span lang="en">There will be more of us, we will be older, and we won't be alone in thinking</span></h2>
+<div class="three fig" id="figs"></div>
+<p class="lead" style="margin-top:48px"><span lang="pl">Technologia nie wybiera celu. To, czy zyskamy czas i zdrowie, czy samotność i zależność od kilku firm, rozstrzygną zwykłe decyzje: w parlamentach, szkołach, pracy i przy kuchennym stole.</span><span lang="en">Technology does not pick the destination. Whether we gain time and health, or loneliness and dependence on a few companies, comes down to ordinary decisions: in parliaments, schools, workplaces and at the kitchen table.</span></p>
+</div></section>
+
+<section class="band pink" id="ai"><div class="in">
+<h2><span lang="pl">W 2030 roku AI będzie raczej współpracownikiem niż czatem</span><span lang="en">By 2030, AI will be more of a co-worker than a chat window</span></h2>
+<p class="lead"><span lang="pl">Oto, na ile prawdopodobne wydają się poszczególne zmiany do końca 2030 roku.</span><span lang="en">Here is how likely each change looks by the end of 2030.</span></p>
+<div class="odds" id="odds"></div>
+<p class="note"><span lang="pl">Procenty to szacunki autora tej strony, czyli modelu AI, a nie wynik badania. Eksperci mocno się różnią: społeczność Metaculus wskazuje na ogólną AI na początku lat 30., a mediana panelu ekspertów LEAP, przy założeniu, że taka AI w ogóle powstanie, to rok 2050.</span><span lang="en">The percentages are estimates by this page's author, an AI model, not survey results. Experts disagree widely: the Metaculus community points to general AI in the early 2030s, while the LEAP expert panel's median, assuming it arrives at all, is 2050.</span></p>
+<div class="risk"><h2><span lang="pl">Co może pójść źle</span><span lang="en">What could go wrong</span></h2><div class="three" id="risks"></div></div>
+</div></section>
+
+<section class="band" id="kids"><div class="in">
+<h2><span lang="pl">Wychowuj człowieka, nie przyszły zawód</span><span lang="en">Raise a person, not a future job title</span></h2>
+<p class="lead"><span lang="pl">Nie da się zgadnąć, jaki zawód przetrwa. Można za to dać dziecku rzeczy, które przydadzą się w każdym scenariuszu.</span><span lang="en">You can't guess which job will survive. You can give a child things that help in every scenario.</span></p>
+<div class="age"><div><label for="yr"><span lang="pl">Rok urodzenia dziecka</span><span lang="en">Child's birth year</span></label><select id="yr"></select></div><p id="say" aria-live="polite"></p></div>
+<div class="ages" id="ages"></div>
+<div class="split"><div><h2><span lang="pl">Najpierw samodzielnie, potem z AI</span><span lang="en">Try first, then ask AI</span></h2>
+<p class="lead"><span lang="pl">To najważniejsza zasada na tej stronie. Według OECD uczniowie z ogólnym czatem AI oddają lepsze prace, ale przewaga znika, a czasem się odwraca, gdy na egzaminie go zabraknie. Narzędzia zaprojektowane do nauki wypadają lepiej.</span><span lang="en">This is the most important rule on the page. The OECD finds that students using a general AI chatbot hand in better work, but the advantage disappears, and sometimes reverses, when it is taken away in an exam. Tools designed for learning do better.</span></p></div>
+<ol id="skills"></ol></div>
+</div></section>
+
+<section class="band coral" id="now"><div class="in">
+<h2><span lang="pl">Cztery rzeczy, które możesz zacząć w tym tygodniu</span><span lang="en">Four things you can start this week</span></h2>
+<ol id="week"></ol>
+</div></section>
+</main>
+<footer class="band plum"><div class="in">
+<h2><span lang="pl">Skąd to wiemy</span><span lang="en">Where this comes from</span></h2>
+<ul id="src"></ul>
+<p><span lang="pl">Stronę napisała AI w grudniu 2026 na podstawie powyższych źródeł, w większości ze streszczeń w wyszukiwarce. Rady dla rodziców to opinia, nie porada medyczna ani psychologiczna.</span><span lang="en">Written by an AI in December 2026 from the sources above, mostly via search summaries. The parenting advice is opinion, not medical or psychological advice.</span></p>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),R=document.documentElement;
+const t=(p,e)=>`<span lang="pl">${p}</span><span lang="en">${e}</span>`;
+const put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
+put('figs',[
+[t('10,3 mld','10.3bn'),'Szczyt ludności świata','Peak world population','Według ONZ osiągniemy go w połowie lat 80. tego wieku, a potem liczba ludzi zacznie powoli spadać. Około 2080 roku osób po 65. roku życia będzie więcej niż dzieci.','The UN expects it in the mid-2080s, followed by a slow decline. By around 2080 there will be more people over 65 than children.'],
+[t('~4 mies.','~4 months'),'Tyle trwa podwojenie zasięgu AI','For AI’s reach to double','Mniej więcej w takim tempie rośnie długość zadań, które AI kończy samodzielnie, głównie w programowaniu. Mierzy to organizacja METR. Trend może zwolnić.','That is roughly how fast the length of tasks AI can finish alone is growing, mostly in software. METR measures it. The trend may slow.'],
+[t('+78 mln','+78m'),'Miejsc pracy netto do 2030','Net new jobs by 2030','Pracodawcy pytani przez Światowe Forum Ekonomiczne spodziewają się 170 mln nowych i 92 mln utraconych. To nie muszą być te same osoby ani miejsca.','Employers surveyed by the World Economic Forum expect 170m created and 92m lost. Not necessarily for the same people or in the same places.']
+],a=>`<div><b class="n">${a[0]}</b><h3>${t(a[1],a[2])}</h3><p>${t(a[3],a[4])}</p></div>`);
+put('odds',[
+[85,'AI samodzielnie wykonuje kilkudniowe zadania przy komputerze','AI completes multi-day computer tasks alone','Kod, analizy, dokumenty. Człowiek zleca i sprawdza.','Code, analysis, paperwork. A person assigns and checks.'],
+[75,'Większość prac biurowych istnieje, ale wygląda inaczej','Most office jobs exist but look different','Najtrudniej mają początkujący, bo proste zadania znikają pierwsze.','Beginners have it hardest, since simple tasks go first.'],
+[70,'Dobry korepetytor AI jest dostępny dla większości uczniów w Europie','A good AI tutor is within reach of most European pupils','Dostęp to nie to samo co nauka. Nadal potrzebny jest dorosły, któremu zależy.','Access is not learning. It still takes an adult who cares.'],
+[30,'AI przewyższa ludzi w prawie każdej pracy umysłowej','AI beats people at almost all mental work','Mniej niż połowa szans, ale za dużo, by to ignorować.','Less than even odds, but too high to ignore.'],
+[10,'Robot domowy sprząta i gotuje w zwykłym domu','A home robot cleans and cooks in an ordinary home','Świat fizyczny jest trudniejszy niż tekst.','The physical world is harder than text.']
+],a=>`<div><div><h3>${t(a[1],a[2])}</h3><p>${t(a[3],a[4])}</p></div><div class="bar"><i style="width:${a[0]}%">${a[0]}%</i></div></div>`);
+put('risks',[
+['Prawda staje się droższa','Truth gets more expensive','Fałszywy głos, zdjęcie czy film zrobi każdy. Zaufanie trzeba będzie opierać na źródle, a nie na wyglądzie.','Anyone can fake a voice, photo or video. Trust has to rest on the source, not on how it looks.'],
+['Władza w niewielu rękach','Power in few hands','Najsilniejsze systemy ma garstka firm i państw. Potrzebne są prawo, kontrola i konkurencja.','A handful of companies and states hold the strongest systems. We need laws, oversight and competition.'],
+['Systemy, których nie rozumiemy','Systems we don’t understand','Im więcej AI robi sama, tym ważniejsze testy bezpieczeństwa i możliwość jej zatrzymania.','The more AI does alone, the more safety testing and the ability to stop it matter.']
+],a=>`<div><h3>${t(a[0],a[1])}</h3><p>${t(a[2],a[3])}</p></div>`);
+const A=[[0,5,'0–5 lat','Ages 0–5','Rozmowa, ruch, zabawa, sen. Czytajcie razem codziennie.','Talk, movement, play, sleep. Read together every day.','AI: niepotrzebna. Twarz rodzica uczy więcej niż ekran.','AI: not needed. A parent’s face teaches more than a screen.'],
+[6,9,'6–9 lat','Ages 6–9','Czytanie, pisanie ręczne, liczenie w pamięci. Nuda i podwórko też są w programie.','Reading, handwriting, mental arithmetic. Boredom and playing outside count too.','AI: tylko razem, z ciekawości. Pokaż dziecku, że się myli.','AI: only together, out of curiosity. Show them it makes mistakes.'],
+[10,13,'10–13 lat','Ages 10–13','Własne projekty, sport, instrument, obowiązki w domu. Przyjaźnie na żywo.','Own projects, sport, an instrument, chores. Friendships in person.','AI: jako nauczyciel, który pyta, a nie autor wypracowań.','AI: as a teacher that asks questions, not an essay writer.'],
+[14,18,'14–18 lat','Ages 14–18','Pierwsza praca, wolontariat, pieniądze, prawdziwa odpowiedzialność.','A first job, volunteering, money, real responsibility.','AI: narzędzie do budowania własnych rzeczy. Nastolatek umie obronić każde zdanie, które oddaje.','AI: a tool for building their own things. A teen can defend every sentence they hand in.']];
+put('ages',A,a=>`<article><h3>${t(a[2],a[3])}</h3><p>${t(a[4],a[5])}</p><p><b>${t(a[6],a[7])}</b></p></article>`);
+put('skills',[
+['Myślenie i podstawy','Thinking and the basics','Bez wiedzy we własnej głowie nie da się ocenić, czy AI ma rację.','Without knowledge in your own head, you can’t tell whether AI is right.'],
+['Wytrwałość','Staying power','Pozwól, by było trudno. Pracodawcy stawiają odporność i elastyczność tuż za myśleniem analitycznym.','Let things be hard. Employers rank resilience and flexibility right behind analytical thinking.'],
+['Relacje','Relationships','Harvardzkie badanie trwające od 1938 roku wiąże dobre relacje w wieku 50 lat ze zdrowiem na starość silniej niż poziom cholesterolu.','A Harvard study running since 1938 links good relationships at 50 to health in old age more strongly than cholesterol.'],
+['Ciekawość i sprawczość','Curiosity and agency','Dziecko, które samo coś zaczyna i kończy, poradzi sobie z narzędziami, których jeszcze nie ma.','A child who starts and finishes things will cope with tools that don’t exist yet.']
+],a=>`<li><b>${t(a[0],a[1])}</b>${t(a[2],a[3])}</li>`);
+put('week',[
+['Jeden posiłek dziennie bez telefonów','One phone-free meal a day','Dorośli też odkładają. Dzieci kopiują to, co robimy.','Adults put theirs away too. Children copy what we do.'],
+['Rodzinne hasło bezpieczeństwa','A family safe word','Gdy zadzwoni „wnuczek” z prośbą o pieniądze, zapytajcie o hasło.','If a “grandchild” calls asking for money, ask for the word.'],
+['Godzina z AI, ramię w ramię','An hour with AI, side by side','Zapytajcie o coś, na czym się znacie, i poszukajcie błędów.','Ask about something you know well and hunt for errors.'],
+['Jedna rzecz zrobiona rękami','One thing made by hand','Ciasto, karmnik, rower. Efekt, którego nie da się wygenerować.','A cake, a bird feeder, a bike repair. A result you can’t generate.']
+],a=>`<li><b>${t(a[0],a[1])}</b>${t(a[2],a[3])}</li>`);
+put('src',[
+['https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf','ONZ: prognozy ludności świata 2024','UN: World Population Prospects 2024'],
+['https://metr.org/blog/2026-11-20-q4-2026-capability-update/','METR: możliwości AI, listopad 2026','METR: AI capability update, November 2026'],
+['https://www.weforum.org/publications/the-future-of-jobs-report-2025/','WEF: raport o przyszłości pracy 2025','WEF: Future of Jobs Report 2025'],
+['https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html','OECD: edukacja cyfrowa 2026','OECD: Digital Education Outlook 2026'],
+['https://forecastingresearch.substack.com/p/leap-wave-8-ai-timelines','LEAP: prognozy ekspertów na temat AI','LEAP: expert AI timelines'],
+['https://www.metaculus.com/questions/5121/','Metaculus: kiedy powstanie ogólna AI','Metaculus: date of general AI'],
+['https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/','Harvard: badanie rozwoju dorosłych','Harvard: Study of Adult Development']
+],a=>`<li><a href="${a[0]}">${t(a[1],a[2])}</a></li>`);
+// Polish typography: no single-letter word left at a line end
+const w=document.createTreeWalker(document.body,4);while(w.nextNode()){const n=w.currentNode;if(n.parentElement.closest('[lang=pl]')&&n.parentElement.tagName!='SCRIPT')n.data=n.data.replace(/(^|[\s(])([aiouwz]) /gi,'$1$2\u00a0')}
+const get=k=>{try{return localStorage.getItem(k)}catch{}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const Y=new Date().getFullYear(),s=$('yr');
+for(let y=Math.max(Y,2026);y>=Y-18;y--)s.add(new Option(y,y));
+s.value=get('yr')||Y-7;if(!s.value)s.value=Y-7;
+const say=()=>{const now=Y-s.value,n=2030-s.value,pl=R.lang=='pl';
+const u=n==1?'rok':n%10>1&&n%10<5&&(n<12||n>14)?'lata':'lat';
+$('say').textContent=pl?`W 2030 roku Twoje dziecko skończy ${n} ${u}. `+(n>=18?'Będzie dorosłe.':n>=13?'Będzie nastolatkiem.':n>=7?'Będzie w szkole.':'Szkoła dopiero przed nim.')
+:`In 2030 your child turns ${n}. `+(n>=18?'They will be an adult.':n>=13?'They will be a teenager.':n>=7?'They will be at school.':'School will still be ahead.');
+[...$('ages').children].forEach((e,i)=>e.classList.toggle('on',now>=A[i][0]&&now<=A[i][1]))};
+const lang=l=>{R.lang=l;for(const x of ['pl','en'])$('b-'+x).setAttribute('aria-pressed',x==l);say()};
+for(const x of ['pl','en'])$('b-'+x).onclick=()=>{lang(x);set('where-lang',x)};
+s.onchange=()=>{set('yr',s.value);say()};
+const L=get('where-lang');lang(L=='pl'||L=='en'?L:/^pl/i.test(navigator.language)?'pl':'en');
+}
+</script>
+</body></html>

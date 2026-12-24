@@ -9,6 +9,11 @@ blog.html               post list — written by hand, newest first
 algolearn/
   index.html            AlgoLearn episode list — by hand, newest first
   <slug>.html           one episode, as exported, plus a few added lines
+where/
+  index.html            opens max.html; not indexed
+  <effort>.html         one page per AI effort level: medium, high, xhigh, max
+  effort.css            the switcher bar shared by the four
+  fonts/                their fonts, self-hosted, with the OFL licences
 post.html               redirect shim for old ?slug= links; not indexed
 contact.html            about, timeline, socials
 privacy.html            site + newsletter privacy notice
@@ -161,6 +166,20 @@ anywhere) that draws itself with JavaScript. It goes in as exported, plus a few 
    and in the `# AlgoLearn` section of `llms-full.txt`. The episode itself is
    invisible to a crawler that runs no JavaScript, so those descriptions are all an AI
    reader gets — write them as the actual takeaway, not a teaser.
+
+## /where/
+
+One prompt ("where are we going, how to raise kids, where will AI be in 2030") given to
+an AI at four effort levels: Medium, High, xHigh and Max. Each result is a self-contained
+page in Polish and English, kept as exported apart from:
+
+- **The effort bar** — `<div class="effort">` above each page's own header, styled by
+  `where/effort.css`. It is markup, repeated in all four pages; to add a level, add its
+  link in each of them and in `where/index.html`.
+- **Local fonts** — the exports loaded Google Fonts. The files are in `where/fonts/`
+  instead, so `privacy.html` stays true about third-party requests.
+- **One language key** — all four store the PL/EN choice in `localStorage` under
+  `where-lang`, so it survives switching between them.
 
 ## Visit counter (AlgoLearn)
 

@@ -49,6 +49,10 @@ descriptions below are the text content.
 - [Bubble sort](https://www.gradomski.dev/algolearn/bubble-sort.html) (episode 2, 29 October 2026): without the swapped flag bubble sort always makes n(n − 1)/2 comparisons — 28 for 8 elements, about 500 billion for a million; the flag stops early when a pass made no swap, but the worst case stays O(n²)
 - [Binary search](https://www.gradomski.dev/algolearn/binary-search.html) (episode 1, 29 October 2026): every comparison discards half the range, so n elements need at most ⌈log₂(n + 1)⌉ comparisons — 4 for 15 elements, 20 for a million
 
+## Where are we going
+
+- [Max](https://www.gradomski.dev/where/max.html), [xHigh](https://www.gradomski.dev/where/xhigh.html), [High](https://www.gradomski.dev/where/high.html), [Medium](https://www.gradomski.dev/where/medium.html): one prompt — where humanity is heading, how to raise children, where AI will be in 2030 — answered by an AI at four effort levels, as four Polish/English pages to compare. Written by AI, with sources linked on each page
+
 ## About
 
 - [About & contact](https://www.gradomski.dev/contact.html): background, career timeline, and where to find me — GitHub [@gregrdm](https://github.com/gregrdm), [LinkedIn](https://www.linkedin.com/in/grzegorz-radomski/), contact@gradomski.dev

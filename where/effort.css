@@ -1,0 +1,13 @@
+/* The effort switcher shared by the /where/ pages. It sits above each page's own
+   header, in the same spot on all four, so you can flip between them without
+   moving the pointer. Colours come from the --bar/--on/--on-ink set in each page. */
+.where-top{position:sticky;top:0;z-index:20}
+.where-top>header{position:static}
+.effort{display:flex;align-items:center;gap:4px;height:44px;padding-inline:max(16px,5vw,calc(50% - 620px));background:var(--bar);color:#fff;font:600 15px/1 Figtree,system-ui,sans-serif}
+.effort span{flex:0 0 58px}
+.effort a{flex:0 1 84px;min-width:0;display:flex;align-items:center;justify-content:center;height:44px;color:#fff;text-decoration:none;border:solid transparent;border-width:5px 2px;background-clip:padding-box!important;border-radius:12px}
+.effort a:hover{text-decoration:underline;text-underline-offset:4px}
+.effort a[aria-current]{background:var(--on);color:var(--on-ink)}
+.effort a:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+/* On a phone the bar scrolls away and only the page's own header stays. */
+@media(max-width:760px){.where-top{top:-44px}}

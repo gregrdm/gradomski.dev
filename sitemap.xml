@@ -94,6 +94,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.gradomski.dev/where/max.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gradomski.dev/where/xhigh.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gradomski.dev/where/high.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gradomski.dev/where/medium.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.gradomski.dev/contact.html</loc>
     <lastmod>2026-08-09</lastmod>
     <changefreq>monthly</changefreq>
