@@ -31,13 +31,14 @@
 <header>
 <p class="lang"><a href="privacy-policy.html" hreflang="en" lang="en">English</a> · <strong>Polski</strong></p>
 <h1>Polityka prywatności — Skydial</h1>
-<p class="meta">Ostatnia aktualizacja: <time datetime="2026-12-17">17 grudnia 2026</time></p>
+<p class="meta">Ostatnia aktualizacja: <time datetime="2026-12-30">30 grudnia 2026</time></p>
 </header>
 
 <div class="tldr">
   <strong>W skrócie.</strong> Skydial to ekran główny na Androida. Twoje
-  aplikacje, wydarzenia z kalendarza i muzyka są odczytywane <strong>na Twoim
-  telefonie</strong> i nie trafiają do nas. Nie ma reklam, kont ani statystyk
+  aplikacje, wydarzenia z kalendarza, muzyka, liczba powiadomień oraz, jeśli
+  włączysz ich szukanie, kontakty są odczytywane <strong>na Twoim telefonie</strong>
+  i nie trafiają do nas. Nie ma reklam, kont ani statystyk
   użytkowania. Skydial łączy się z internetem w czterech sprawach: żeby znaleźć
   Twoje miasto, pobrać prognozę pogody, obsłużyć opcjonalny zakup i wysłać raport
   o awarii. Raporty możesz wyłączyć.
@@ -65,10 +66,13 @@
 
 <h2>3. Dane, które zostają na telefonie</h2>
 <ul>
-  <li><strong>Zainstalowane aplikacje.</strong> Aplikacja odczytuje listę aplikacji, które mają ikonę lub widget, żeby je pokazać i otwierać.</li>
+  <li><strong>Zainstalowane aplikacje.</strong> Aplikacja odczytuje listę aplikacji, które mają ikonę lub widget, żeby je pokazać i otwierać. Gdy jest Twoim ekranem głównym, odczytuje też skróty udostępniane przez aplikacje, żeby wyszukiwarka znajdowała czynności takie jak „Nowa wiadomość”.</li>
   <li><strong>Twoje miasto.</strong> Wpisujesz je samodzielnie. Aplikacja nie prosi o dostęp do lokalizacji. Nazwa i współrzędne miasta są zapisane na telefonie i służą do obliczania wschodu i zachodu słońca.</li>
   <li><strong>Kalendarz.</strong> Za Twoją zgodą Aplikacja odczytuje wydarzenia, żeby pokazać je na ekranie głównym. Nie zmienia ich, nie kopiuje i nigdzie nie wysyła.</li>
-  <li><strong>Muzyka.</strong> Jeśli na to pozwolisz, Aplikacja pokazuje, co jest odtwarzane: tytuł, wykonawcę, okładkę i nazwę odtwarzacza. Android daje taką możliwość tylko razem z dostępem do powiadomień. Aplikacja nie czyta Twoich powiadomień i prosi system, żeby jej ich nie przekazywał.</li>
+  <li><strong>Muzyka.</strong> Jeśli na to pozwolisz, Aplikacja pokazuje, co jest odtwarzane: tytuł, wykonawcę, okładkę i nazwę odtwarzacza. Android daje taką możliwość tylko razem z dostępem do powiadomień. Co Aplikacja robi z tym dostępem, opisuje następny punkt.</li>
+  <li><strong>Powiadomienia.</strong> Mając dostęp do powiadomień, Aplikacja liczy powiadomienia każdej aplikacji, żeby pokazać kropkę lub liczbę na jej ikonie. W tym celu sprawdza, z której aplikacji pochodzi powiadomienie, oraz jego techniczne oznaczenia, np. czy aplikacja pozwala pokazać je na ikonie i jaką liczbę ono niesie. Nie czyta tytułów ani treści, nie zapisuje powiadomień i nigdzie ich nie wysyła. Te znaczki wyłączysz w ustawieniach Aplikacji.</li>
+  <li><strong>Kontakty.</strong> Szukanie kontaktów jest domyślnie wyłączone. Jeśli je włączysz i wyrazisz zgodę, Aplikacja przeszukuje kontakty po nazwie podczas pisania i pokazuje pasujące. Dotknięcie otwiera kontakt w aplikacji kontaktów. Aplikacja nie zapisuje Twoich kontaktów i nigdzie ich nie wysyła.</li>
+  <li><strong>Twoje własne krajobrazy.</strong> Sam wybierasz zdjęcia i Aplikacja dostaje tylko je. Przechowuje na telefonie własne, narysowane na nowo kopie, bez lokalizacji i innych danych zapisanych w oryginalnym zdjęciu.</li>
   <li><strong>Tryb „Nie przeszkadzać”.</strong> Aplikacja sprawdza, czy jest włączony, żeby tryb skupienia mógł działać razem z nim. Nigdy go nie zmienia.</li>
   <li><strong>Twoje ustawienia,</strong> na przykład kolory, układ, treść powitania i aplikacje na ekranie głównym.</li>
 </ul>
@@ -76,7 +80,13 @@
   Te dane znikają, gdy wyczyścisz dane Aplikacji lub ją odinstalujesz. Jeśli masz
   w telefonie włączoną kopię zapasową Androida, system może zapisać ustawienia
   Aplikacji, w tym miasto, na <strong>Twoim koncie Google</strong>. Nie mamy
-  dostępu do tej kopii, a wyłączysz ją w ustawieniach telefonu.
+  dostępu do tej kopii, a wyłączysz ją w ustawieniach telefonu. Twoje własne
+  krajobrazy do niej nie trafiają.
+</p>
+<p>
+  Twój krajobraz opuszcza telefon tylko wtedy, gdy go udostępnisz. Plik
+  <code>.skydial</code> zawiera jego obrazki, nazwę i Twój podpis, jeśli go
+  dodasz, i trafia do wybranej przez Ciebie aplikacji lub osoby.
 </p>
 <p>
   Widgety innych aplikacji, które umieścisz na ekranie głównym, działają w ramach
@@ -140,7 +150,8 @@
 <ul>
   <li><strong>Internet i stan sieci</strong> — funkcje wymienione w punkcie 4.</li>
   <li><strong>Kalendarz (odczyt)</strong> — pokazywanie wydarzeń. Opcjonalne.</li>
-  <li><strong>Dostęp do powiadomień</strong> — pokazywanie odtwarzacza muzyki i sterowanie nim. Opcjonalne.</li>
+  <li><strong>Dostęp do powiadomień</strong> — pokazywanie odtwarzacza muzyki i sterowanie nim oraz znaczki na ikonach aplikacji. Opcjonalne.</li>
+  <li><strong>Kontakty (odczyt)</strong> — znajdowanie kontaktów w wyszukiwarce. Opcjonalne.</li>
   <li><strong>Alarmy</strong> — otwieranie aplikacji zegara po dotknięciu zegara.</li>
   <li><strong>Prośba o odinstalowanie aplikacji</strong> — otwieranie systemowego okna odinstalowania, gdy je wybierzesz. Android zawsze prosi o potwierdzenie.</li>
   <li><strong>Płatności (Billing)</strong> — opcjonalny zakup w Google Play.</li>
