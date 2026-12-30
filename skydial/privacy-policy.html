@@ -31,13 +31,13 @@
 <header>
 <p class="lang"><strong>English</strong> · <a href="privacy-policy-pl.html" hreflang="pl" lang="pl">Polski</a></p>
 <h1>Privacy Policy — Skydial</h1>
-<p class="meta">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
+<p class="meta">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
 </header>
 
 <div class="tldr">
   <strong>In short.</strong> Skydial is a home screen for Android. Your apps,
-  calendar events and music are read <strong>on your phone</strong> and are not
-  sent to us. There are no ads, no accounts and no usage analytics. Skydial
+  calendar events, music, notification counts and, if you turn contact search on,
+  contacts are read <strong>on your phone</strong> and are not sent to us. There are no ads, no accounts and no usage analytics. Skydial
   connects to the internet for four things: finding your town, the weather
   forecast, the optional purchase and crash reports, which you can turn off.
 </div>
@@ -63,10 +63,13 @@
 
 <h2>3. Data that stays on your phone</h2>
 <ul>
-  <li><strong>Installed apps.</strong> The App reads the list of apps that have an icon or a widget, so that it can show and open them.</li>
+  <li><strong>Installed apps.</strong> The App reads the list of apps that have an icon or a widget, so that it can show and open them. While it is your home screen, it also reads the shortcuts that apps offer, so that search can find actions such as “New message”.</li>
   <li><strong>Your town.</strong> You type it in yourself. The App does not ask for access to your location. Its name and coordinates are kept on the phone to work out sunrise and sunset.</li>
   <li><strong>Calendar.</strong> With your permission, the App reads your events to show them on the home screen. It does not change them, copy them or send them anywhere.</li>
-  <li><strong>Music.</strong> If you allow it, the App shows what is playing: title, artist, cover and the player’s name. Android grants this only together with notification access. The App does not read your notifications and asks the system not to pass them on.</li>
+  <li><strong>Music.</strong> If you allow it, the App shows what is playing: title, artist, cover and the player’s name. Android grants this only together with notification access. See the next point for what the App does with that access.</li>
+  <li><strong>Notifications.</strong> With notification access, the App counts each app’s notifications to put a dot or a number on its icon. For that it looks at which app a notification comes from and at technical marks, such as whether the app lets it show on the icon and what number it carries. It does not read titles or message texts, and it does not save notifications or send them anywhere. You can turn these badges off in the App’s settings.</li>
+  <li><strong>Contacts.</strong> Contact search is off by default. If you turn it on and allow access, the App searches your contacts by name as you type and shows the matches. Tapping one opens it in your contacts app. The App does not save your contacts or send them anywhere.</li>
+  <li><strong>Your own landscapes.</strong> You choose the photos, and the App gets only those. It keeps its own redrawn copies on the phone, without the location and other data saved in the original photo.</li>
   <li><strong>Do Not Disturb.</strong> The App checks whether it is on, so that focus mode can follow it. It never changes it.</li>
   <li><strong>Your settings,</strong> such as colours, layout, greeting text and the apps on the home screen.</li>
 </ul>
@@ -74,7 +77,13 @@
   This data is removed when you clear the App’s data or uninstall it. If Android
   backup is turned on in your phone, the system may store the App’s settings,
   including your town, in <strong>your own Google account</strong>. We have no
-  access to that copy, and you can turn it off in the phone’s settings.
+  access to that copy, and you can turn it off in the phone’s settings. Your own
+  landscapes are not included in it.
+</p>
+<p>
+  A landscape of yours leaves the phone only when you share it. The
+  <code>.skydial</code> file holds its pictures, its name and your signature, if
+  you add one, and goes to the app or person you choose.
 </p>
 <p>
   Widgets of other apps that you place on the home screen are run by those apps,
@@ -137,7 +146,8 @@
 <ul>
   <li><strong>Internet and network state</strong> — the features listed in section 4.</li>
   <li><strong>Calendar (read)</strong> — showing your events. Optional.</li>
-  <li><strong>Notification access</strong> — showing and controlling the music player. Optional.</li>
+  <li><strong>Notification access</strong> — showing and controlling the music player, and badges on app icons. Optional.</li>
+  <li><strong>Contacts (read)</strong> — finding contacts in search. Optional.</li>
   <li><strong>Alarms</strong> — opening your clock app when you tap the clock.</li>
   <li><strong>Requesting to uninstall apps</strong> — opening the system’s uninstall window when you choose it. Android always asks you to confirm.</li>
   <li><strong>Billing</strong> — the optional purchase in Google Play.</li>
