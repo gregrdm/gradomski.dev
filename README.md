@@ -15,6 +15,7 @@ where/
   effort.css            the switcher bar shared by the four
   fonts/                their fonts, self-hosted, with the OFL licences
 post.html               redirect shim for old ?slug= links; not indexed
+zyczenia2027.html       New Year greeting card, self-contained; not indexed, not in the sitemap
 contact.html            about, timeline, socials
 privacy.html            site + newsletter privacy notice
 robots.txt              open to every crawler; points at the sitemap
@@ -30,6 +31,7 @@ assets/
   css/policy.css        the app privacy policies' own small stylesheet
   js/site.js            SITE config, theme toggle, mobile nav, newsletter form
   js/analytics.js       GoatCounter loader — AlgoLearn pages only
+  fonts/                Sansita for zyczenia2027.html (its Figtree comes from where/fonts/)
   img/screens/          landing-page shots, copied from sqTile/docs/store-screenshots/
   img/blog/             post covers
   img/                  favicon, og cover, avatar
